@@ -140,12 +140,16 @@
           <span id="badge-characters" class="px-1.5 py-0.5 rounded-md text-[11px] font-bold bg-[#1B2334] text-slate-300">0</span>
         </button>
         <button id="tab-companies" onclick="switchTab('companies')" class="tab-btn w-full flex items-center justify-between gap-3 px-4 py-3 font-mono text-[12.5px] font-semibold tracking-[0.08em] uppercase text-left cursor-pointer transition-colors text-noir-muted hover:text-white hover:bg-noir-cardHover">
-          <span>FÖRETAG</span>
+          <span>GRUPPER</span>
           <span id="badge-companies" class="px-1.5 py-0.5 rounded-md text-[11px] font-bold bg-[#1B2334] text-slate-300">0</span>
         </button>
         <button id="tab-locations" onclick="switchTab('locations')" class="tab-btn w-full flex items-center justify-between gap-3 px-4 py-3 font-mono text-[12.5px] font-semibold tracking-[0.08em] uppercase text-left cursor-pointer transition-colors text-noir-muted hover:text-white hover:bg-noir-cardHover">
           <span>PLATSER</span>
           <span id="badge-locations" class="px-1.5 py-0.5 rounded-md text-[11px] font-bold bg-[#1B2334] text-slate-300">0</span>
+        </button>
+        <button id="tab-objects" onclick="switchTab('objects')" class="tab-btn w-full flex items-center justify-between gap-3 px-4 py-3 font-mono text-[12.5px] font-semibold tracking-[0.08em] uppercase text-left cursor-pointer transition-colors text-noir-muted hover:text-white hover:bg-noir-cardHover">
+          <span>OBJEKT</span>
+          <span id="badge-objects" class="px-1.5 py-0.5 rounded-md text-[11px] font-bold bg-[#1B2334] text-slate-300">0</span>
         </button>
         <button id="tab-events" onclick="switchTab('events')" class="tab-btn w-full flex items-center justify-between gap-3 px-4 py-3 font-mono text-[12.5px] font-semibold tracking-[0.08em] uppercase text-left cursor-pointer transition-colors text-noir-muted hover:text-white hover:bg-noir-cardHover">
           <span>HÄNDELSER</span>
@@ -180,37 +184,6 @@
         </div>
       </div>
 
-      <!-- Spoiler-skydd box -->
-      <div class="w-full rounded-xl bg-noir-amberDark/90 border border-noir-amberBorder px-3.5 py-2.5 mb-3 flex items-center gap-3">
-        <!-- Hänglås-ikon (SVG) -->
-        <svg class="w-4 h-4 text-noir-amber flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-          <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-        </svg>
-        <div class="font-mono text-[11px] sm:text-[11.5px] font-semibold tracking-[0.06em] text-noir-amberBright uppercase leading-snug">
-          <span id="hdr-lock"></span>
-        </div>
-      </div>
-
-      <!-- Progress-kort -->
-      <div class="w-full rounded-xl bg-noir-card border border-noir-border px-3.5 py-3">
-        <!-- Rad 1 -->
-        <div class="flex items-center justify-between font-mono text-[11px] tracking-[0.06em] mb-2">
-          <span class="text-noir-muted uppercase">ORIGINS PROGRESS</span>
-          <span class="text-noir-amberBright font-bold"><span id="hdr-prog"></span></span>
-        </div>
-
-        <!-- Progress bar (42%) -->
-        <div class="w-full h-1.5 bg-[#1B2232] rounded-full overflow-hidden mb-2.5">
-          <div class="h-full rounded-full progress-gradient transition-all duration-500" id="hdr-bar" style="width: 41.67%;"></div>
-        </div>
-
-        <!-- Rad 2 -->
-        <div class="flex items-center justify-between font-mono text-[10.5px] tracking-[0.05em] text-noir-muted">
-          <span>KANON-VERK: 1 / 14 PÅGÅENDE</span>
-          <span class="text-slate-400"><span id="hdr-after"></span></span>
-        </div>
-      </div>
     </header>
 
     <!-- ==================== SEKTIONSRUBRIK + SÖK ==================== -->
@@ -501,7 +474,7 @@
             '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Detektiven (2009)</strong><br>År 2009 är Cal LAPD-detektiv med kalla fall som specialitet. Han besöker ofta Nia på sjukhuset, men hon förblir katatonisk. Vid ett inbrott i en tvättinrättning hittar han en replikant i bakrummet som skanderar en ramsa om frihet innan den dör, och Cal får en känsla av att allt är på väg att förändras (Origins #1).',
             '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Lydia Kine-fallet (#1–#5)</strong><br>Cal får utreda Tyrell-ingenjören Lydia Kines till synes självmord och blir den förste utomstående som släpps in i Tyrells högkvarter. Där möter han Effie Koropey, som hittade kroppen, och Ilora Stahl, som hävdar att all information redan skickats och menar att hans talanger vore bättre använda hos Tyrell. På La Plume Sauvage försöker Divina avråda honom från att ansluta sig, för Nias skull. Marcus Kine säger att dödsfallet mörkas, och Cal räddar honom undan en stor låda som någon försöker välta över honom. Effie ringer och berättar att en Nexus-5-prototyp rymde natten då Lydia dog (Origins #1).',
             'På bårhuset ser Cal att Lydias skador inte stämmer med självmord, vilket irriterar hans sergeant Gutman, och Marcus har då försvunnit från stationen. På Nemo’s Diner berättar Effie att Nexus-5 programmerades att ständigt optimera sig själv, och Cal frågar varför replikanter alls görs så lika människor (Origins #2). Han drömmer om sig själv som barn, redo att hoppa från en byggnad medan Nia springer för att stoppa honom, och bråkar med Effie om vad deras yrkesval egentligen är värda. I Lydias lägenhet utlöser han sprinklersystemet med sin tändare och avslöjar bakhåll av klädda män, innan han riktar pistolen mot Asa (Origins #3).',
-            'Jakten på Asa går över hustaken, ner på gatorna och in på ett museum, där Stahl skjuter Effie. Hon beordrar Cal att eliminera Nexus-5:an och hitta Marcus. Cal låter Asa ta farväl av Effie och inser att Asa inte är Nexus-5:an, varpå de går samman för att rädda människorna i slummen och hantera Nexus-5:an. Marcus tas till Divina, och Cal ljuger för Gutman att Lydias död var självmord (Origins #4). Cal misstänker att något är fel med replikanten Arnault och hjälper Asa föra honom till La Plume Sauvage. När han besöker Nia konfronterar Stahl honom, men han skäller ut henne (Origins #5).',
+            'Jakten på Asa går över hustaken, ner på gatorna och in på ett museum, där Stahl skjuter Effie. Hon beordrar Cal att eliminera Nexus-5:an inom en vecka och hitta Marcus. Cal låter Asa ta farväl av Effie och inser att Asa inte är Nexus-5:an, varpå de går samman för att rädda människorna i slummen och hantera Nexus-5:an. Marcus tas till Divina, och Cal ljuger för Gutman att Lydias död var självmord (Origins #4). Cal har lämnat kåren i protest mot det korrupta förhållandet mellan LAPD och Tyrell, men är fortfarande bunden till Nexus-5-uppdraget eftersom Stahl hotat att bränna slummen inom en vecka. Han misstänker att något är fel med replikanten Arnault och hjälper Asa föra honom till La Plume Sauvage. När han besöker Nia konfronterar Stahl honom, men han skäller ut henne (Origins #5).',
             '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Slummen och Nia (#6–#7)</strong><br>I Lindon söker Cal ledtrådar och hamnar på All Caps, där Desiree drar kniv mot honom. Carlisle och gruppen tror att han förrått dem till Tyrell, men Cal använder jackan för att slå ut dem. Han övertygar Desiree, som visar sig veta var Nexus-5:an finns, och hon leder honom dit medan de diskuterar replikanters värde. På avstånd upptäcker han att Nexus-5:an är hans syster Nia (Origins #6–#7).',
             '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Slaget om Sektor 6B (#8–#10)</strong><br>Cal följer Nias grupp tills han tillsammans med Asa konfronterar den. När Asa föreslår en plan reagerar Cal i ilska, nu medveten om att Lydia förde över Nia till Nexus-5. Filip utnyttjar tillfället och slår ner honom, men Cal skjuter honom i armen och förstör delar av hans ansikte med ett rör. Han stryper därefter Asa men släpper taget när Asa lovar att bli bättre än Lydia, och de två hjälper till att besegra Filip (Origins #8).',
             'Medan Stahl anfaller slummen med eld går Cal efter henne tillsammans med Nias älskare Isaac. De hinner inte fram, Isaac skjuts till döds, och Stahl flyr i en spinner (Origins #9). På La Plume Sauvage vaktar Cal tillsammans med Desiree. Nia berättar att hon vill mörda Stahl. Cal invänder att det skulle göra varje replikant till ett mål för Tyrell (Origins #10).',
@@ -546,21 +519,25 @@
           faction: 'others',
           subtitle: 'Replikant med Lydia Kines medvetande',
           badge: 'REPLIKANT // NEXUS-4',
-          born: 'Okänt (konstruerad)',
+          born: 'Okänt (skapad före Lydias död)',
           birthplace: 'Okänt',
-          occupation: 'Replikant, flykting',
-          status: 'Gömmer replikanter med Divina och bygger Voight-Kampff-testet (#12)',
+          occupation: 'Replikant, hjälper flyktingreplikanter',
+          status: 'Skyddar flyktingreplikanter tillsammans med Divina (#12)',
           family: 'Marcus Kine (Lydias bror)',
-          affiliation: 'Ingen. Fd. koppling till Tyrell Corp genom Lydia Kine',
+          affiliation: 'Divina, La Plume Sauvage',
           firstAppearance: 'Blade Runner Origins #2 (identiteten avslöjas i #3)',
-          summary: 'Replikant som bär Dr. Lydia Kines medvetande. Räddar hennes bror Marcus från Tyrell och blir senare Cals allierade.',
+          summary: 'Replikant med Dr. Lydia Kines medvetande, formad efter en man hon ritade som barn. Han räddar Marcus, går samman med Cal och hjälper senare flyktingreplikanter.',
           bio: [
-            'Asa dyker upp i #2 som den mystiska replikant som kraschar spinnern där Marcus Kine fraktas till Tyrell och räddar honom. I #3 avslöjas att Asa bär Lydia Kines medvetande, överfört före hennes död.',
-            'Marcus är kluven och avskräckt och tvivlar på att detta verkligen är hans syster. Asa tar honom till ett pierogistånd för att väcka barndomsminnen, men det slutar illa när stånd-replikanten misshandlas och slår tillbaka. Asa försöker då bevisa sin identitet med Lydias teckningar i hennes lägenhet, men möter Cal Moreaux där.',
-            'I #4 jagas Asa av Cal över hustak, gator och ett museum. Effie skjuts ihjäl av Stahl, och Asa hinner ta farväl. Cal och Asa kommer överens om att gå samman och ta itu med Nexus-5:an.',
-            'I #5 hjälper Asa Cal att stoppa den felfungerande Nexus-4:an Arnault och försöker laga relationen till Marcus, utan framgång.',
-            'I #6 bråkar Asa och Marcus om de ska hålla sig gömda eller leta upp replikanten bakom morden. Asa tror att mördaren är en Nexus-4 som väckts av Nexus-5:an. Under jakten attackeras de i en lägenhet, och Marcus slungas ut genom ett fönster men klarar sig.',
-            'I #7 vägrar Marcus fortfarande acceptera honom. I #8 slår Nia sönder Asa i raseri tills ett barn avleder henne, och Cal strypte honom nästan innan Asa lovade vara bättre än Lydia. I #9 dödar Asa Filip, den vansinniga Nexus-4:an. I #10 stannar han kvar med gruppen när Cal går efter Nia. I #12 skyddar han och Divina replikanter från förföljelse och föreslår en tillflykt i skogen där Lydia och hennes familj brukade campa.'
+            '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Lydia i en ny kropp (#3)</strong><br>Asa är en replikant som bär Lydia Kines medvetande, överfört före hennes död. Utseendet och namnet kommer från en man som Lydia ritade som ung. Asa räddar hennes bror Marcus ur Tyrells klor och tar honom till Virgil för att hitta en vän. Där försöker Asa få Marcus förtroende genom att ta honom till ett pierogistånd och väcka minnen av när deras mor köpte pierogi åt dem som barn. Men replikantkocken på ståndet misshandlas av sin ägare och slår tillbaka, och en förskräckt Marcus försöker lämna, övertygad om att Asa bara är en simulering av hans syster. För att övertyga honom påminner Asa om Lydias teckningar av Asa, som finns kvar i hennes lägenhet (Origins #3).',
+            '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Cal och Effie (#3–#4)</strong><br>När Asa kommer till lägenheten hålls han under pistolhot av Cal Moreaux. Cal jagar Asa över hustaken, ner på gatorna och in på ett museum, där Effie Koropey också dyker upp med något hon vill berätta för Cal. Jakten slutar när Cal tappar Asa ur sikte och Stahl skjuter Effie. Från en brandtrappa hör Asa hur Stahl beordrar Cal att eliminera en förrymd Nexus-5 och hitta Marcus (Origins #3).',
+            'Cal ropar efter Asa och låter honom ta farväl av Effie. Asa rusar fram till hennes livlösa kropp och beklagar att Asas form inte kunde gråta, en egenskap som Effie föreslagit men som Lydia avvisat. Cal får bekräftat att Asa inte är Nexus-5, och de bestämmer sig för att gå samman för att hjälpa slummens människor och ta hand om Nexus-5:an. De för Marcus till La Plume Sauvage för hans säkerhet (Origins #4).',
+            '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Arnault och Marcus (#5–#6)</strong><br>Asa hjälper till att hämta den felfungerande Nexus-4:an Arnault. Asa stoppar honom precis innan han attackerar en boende i lägenheten där han tjänar. När Asa tar ner honom upprepar Arnault hela tiden frågan varför, och fortsätter med det när Asa och Cal tar honom till La Plume Sauvage. Asa kan inte lista ut vad som är fel, och Divina gissar på en existentiell kris, vilket Asa betvivlar eftersom Nexus-4 inte är kapabla till existentiellt tänkande. Arnault dör inom några timmar. Asa försöker också laga relationen till Marcus utan framgång, och efter ett kort samtal med Divina drar han slutsatsen att Marcus bara inte förstår situationen (Origins #5).',
+            'Asa drar senare slutsatsen att mördarreplikanten inte kan vara Nexus-5:an utan en Nexus-4 som väckts av den, ungefär som Arnault. Med Marcus i släptåg söker han efter den. I en lägenhet verkar Marcus förlika sig med Asa och frågar varför Lydia var tvungen att dö, men frågan förblir obesvarad när en man bryter ut ur en ventil och attackerar dem, så att Marcus slungas ut genom ett fönster. Två poliser avbryter bråket, och Asa och angriparen faller ut genom fönstret och skiljs åt. Asa finner Marcus oskadd längst ner, i en container (Origins #6).',
+            '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Nia och Filip (#8)</strong><br>Asa och Cal konfronterar Nexus-5:an Nia Moreaux, en replikant med Cals systers medvetande, genom Lydias försorg. Därför är Cal motståndare till alla Asas förslag, och Asa attackeras av en hämndlysten Nia. Asa tycks inte minnas att Lydia överfört Nia och slås sönder tills en ung flicka som bevittnar det distraherar Nia, så att Asa får övertaget.',
+            'Asa förklarar att transferensexperimentet skulle sluta med dem, eftersom Lydia insåg den potentiella faran, och att han försöker göra det rätt. Han tar sig undan och hittar Cal, som rasande börjar strypa honom tills Asa lovar att bli bättre än Lydia. De går efter Filip, mördar-Nexus-4:an, som de hittar när han attackerar Nia. Cal tacklar Filip, och Asa hoppar på honom och slungar honom genom en rad balkonger tills han halshugger honom. Nia, som ser Asa, gör sig redo att slåss igen, men Tyrell-spinners ledda av Stahl avbryter konfrontationen (Origins #8).',
+            '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Slummen i lågor (#9–#10)</strong><br>När Stahls milis sätter slummen i brand slår Asa sig ihop med Nia för att slå tillbaka mot milisen, medan Cal och Isaac går efter Stahl och resten av Nias grupp ser till att invånarna kommer i säkerhet. Tillsammans sätter de ur spel många ur milisen, varav flera är Nexus-3. Efteråt påpekar Nia för Asa att replikanternas känslor och begär, som var tänkta att få dem att finna glädje i sitt slaveri, gjorde dem benägna till uppror (Origins #9).',
+            'När Asa får veta att Divina utvisat Marcus från La Plume Sauvage på grund av hans roll i anfallet, accepterar han att det var rätt av henne. Senare får han veta av Cal att Nia planerar att mörda Stahl, och Cal ber honom stanna med gruppen medan han själv går efter sin syster (Origins #10).',
+            '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Flyktingar och Cals uppdrag (#12)</strong><br>Två månader efter Nias död hjälper Asa och Divina flyktingreplikanter. När utrymmet börjar ta slut föreslår Asa att de flyttar ut i skogen där Lydias familj tillbringade mycket tid. Asa träffar Cal, som varnar att han och Divina lämnar ett för tydligt spår. Cal ber honom utveckla ett Voight-Kampff-test för blivande Blade Runners, för att rekrytera sådana som med tiden tröttnar på jobbet och börjar kämpa för sina mål i stället för mot dem. Asa ska leverera det utan att de möts direkt, eftersom Cal annars måste skjuta honom (Origins #12).'
           ]
         },
         {
@@ -631,7 +608,7 @@
             '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Barndom (#7)</strong><br>Som barn, kallad Ilchen, hjälper Ilora sin far vid inbrott för att familjen ska få mat. En gång efter ett stöldgods från en elektronikbutik, som de lämnar in på pantbank, belönar hennes far henne med ett äpple. Samma natt fattar familjens bostadshus eld, och Ilora lyckas fly men lämnar kvar sin familj och de andra boende. Familjen bestod av hennes föräldrar, brodern Sabin, systern Georgia och ytterligare ett syskon. Barndomstraumat återkommer för henne i #7 (Origins #7).',
             '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Excel Program (2008)</strong><br>Tidigt i sin karriär på Tyrell Corporation leder Stahl Excel Program, som ska ersätta yrken som läraryrket med replikanter och ge de människor som tränar dem bättre jobb efteråt. Programmet möter motstånd, så Stahl vill använda Dr. Lydia Kines Nexus-5-projekt för att skapa någon som kan främja det. Femteklasslärarinnan Nia Moreaux utpekas som perfekt kandidat, men Stahl möts bara av fientlighet. Veckor senare skadas Nia i ett attentat mot programmet, och Stahl beordrar att hennes ambulans avlyssnas. Nias medvetande förs över till Kines prototyp (Origins #10).',
             '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Fallet Lydia Kine (#1–#5)</strong><br>År 2009 utses Stahl av Eldon Tyrell att hantera LAPD:s frågor om Lydia Kines död. När Cal Moreaux försöker förhöra Effie skickar hon ut henne, insisterar på att svara själv och säger att allt redan skickats till polisen. Hon säger även att hans förmågor vore bättre använda hos Tyrell (Origins #1). Hon besöker Effie när denna försöker nå Lydias filer, upplyser henne om att Lydia raderat allt och ber henne berätta vad Lydia kan ha sagt. Effie och annan Tyrell-personal hämtar Marcus från polisstationen, men spinnern attackeras (Origins #2).',
-            'Stahl överlever kraschen och beordrar en grundlig utredning, men hämtas av sin assistent Osha när hon kallas till ett möte med Eldon Tyrell. Hon hittar sedan filer hos Effie som visar att Lydia upptäckt transferens, men Effie påstår att hon inget vet (Origins #3). Hon ansluter till Cals jakt på Nexus-4:an Asa, och när den leder in på ett museum skjuter hon Effie (Origins #4). Efter replikanten Arnaults död konfronterar hon Cal på sjukhuset där hans syster ligger, men han skäller ut henne och hon lämnar stället, rynkande på pannan i hissen (Origins #5).',
+            'Stahl överlever kraschen och beordrar en grundlig utredning, men hämtas av sin assistent Osha när hon kallas till ett möte med Eldon Tyrell. Hon hittar sedan filer hos Effie som visar att Lydia upptäckt transferens, men Effie påstår att hon inget vet (Origins #3). Hon ansluter till Cals jakt på Nexus-4:an Asa, och när den leder in på ett museum skjuter hon Effie (Origins #4). Efter replikanten Arnaults död konfronterar hon Cal på sjukhuset där hans syster ligger, men han skäller ut henne och hon lämnar stället, rynkande på pannan i hissen (Origins #5). Enligt #5 hade hon dessutom hotat att bränna slummen inom en vecka om Cal inte fångade den rymda replikanten, för att kontrollera honom.',
             '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Slummen i lågor (#6–#9)</strong><br>Hon träffar Gutman för att få honom att mörklägga dödsfallen kring Nexus-5-fallet, men han vägrar och föreslår att Cal gör det (Origins #6). Marcus avslöjar att både Nexus-5:an och Asa, med Lydias medvetande, flytt från högkvarteret. Stahl ursäktar sig och går till förrådet för stridsreplikanter, säker på att hon har läget under kontroll (Origins #7). Hon leder en grupp Nexus-3-replikanter och Marcus till marknaden i slummen och beordrar eldkastarpersonal att sätta den i brand (Origins #8). När marknaden är nästan förstörd beordrar hon att hela slummen ska förgöras. När hon ser Cal gå till motanfall låter hon sin milis koncentrera elden mot honom och flyr i en spinner (Origins #9).',
             '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Följderna (#10–#12)</strong><br>Eldon Tyrell skyller bråket på Nia helt på Stahl, som lämnas ansvarig för att reparera skadorna och förhindra uppror hos framtida replikanter (Origins #10). I en direktsänd tv-intervju bekräftar hon att Excel Program misslyckats men lovar specialiserade replikanter för att reparera skadorna i slummen. När hon börjar beskriva nästa Nexus-replikant avbryts hon av Nia, som riktar en pistol mot henne. Cal bryter in och skjuter Nia i hjärtat (Origins #11). Under de följande två månaderna hjälper Tyrell till att bilda LAPD:s Blade Runner Unit med Cal som förste medlem. Trots vad Stahl säger vid en presskonferens hanterar polisen inte samtal om rymda replikanter utan hennes kontor. Cal, som räddat hennes liv och blivit hennes underordnade, varnar att han ska gå efter henne (Origins #12).'
           ]
@@ -726,16 +703,15 @@
           ]
         },
         {
-          id: 'osha', from: 3, name: 'Osha', initials: 'OS', faction: 'tyrell',
+          id: 'osha', from: 1, name: 'Osha', initials: 'OS', faction: 'tyrell',
           subtitle: 'Ilora Stahls assistent', badge: 'TYRELL // ASSISTENT',
           born: 'Okänt', birthplace: 'Okänt', occupation: 'Assistent åt Ilora Stahl',
-          status: 'I tjänst hos Stahl (#6)', family: 'Okänt', affiliation: 'Tyrell Corporation',
+          status: 'Okänt', family: 'Okänt', affiliation: 'Tyrell Corporation',
           firstAppearance: 'Blade Runner Origins #3',
-          summary: 'Stahls assistent som håller henne informerad och hämtar henne när Eldon Tyrell kallar.',
+          summary: 'Stahls assistent, som ordnar så att Nias ambulans avlyssnas 2008 och hämtar Stahl till ett möte med Eldon Tyrell 2009.',
           bio: [
-            'Osha är Ilora Stahls assistent. I #3 hämtar hon Stahl efter spinnerkraschen så att hon hinner till videomötet med Eldon Tyrell.',
-            'I #6 är hon en del av Stahls apparat när Tyrell försöker hantera de växande replikantmorden.',
-            'I #10 meddelar hon Stahl om explosionen vid Nias skola, varpå Stahl ordnar att ambulansen avlyssnas.'
+            '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Nias olycka (2008)</strong><br>Osha är Ilora Stahls assistent på Tyrell Corporation. År 2008 informerar hon Stahl när Nia Moreaux är på väg till sjukhus efter explosionen. Det får Stahl att ge Osha i uppdrag att ordna så att ambulansen avlyssnas, vilket leder till att Nia förs till Lydia Kines labb (Origins #10).',
+            '<strong class="text-noir-amberBright font-mono text-[11px] tracking-[0.08em] uppercase">Spinnerattacken (2009)</strong><br>Året därpå, medan Stahl leder utredningen efter attacken mot hennes spinner, skickas Osha av Eldon Tyrell för att hämta Stahl till ett möte (Origins #3).'
           ]
         },
         {
@@ -781,12 +757,12 @@
           id: 'filip', from: 1, name: 'Filip', initials: 'FI', faction: 'others',
           subtitle: 'Mordisk Nexus-4-replikant', badge: 'REPLIKANT // NEXUS-4',
           born: 'Okänt', birthplace: 'Okänt', occupation: 'Replikant',
-          status: 'Avliden. Terminerad av Asa (#9)', family: 'Okänt', affiliation: 'Ingen',
+          status: 'Avliden. Terminerad av Asa (#8)', family: 'Okänt', affiliation: 'Ingen',
           firstAppearance: 'Blade Runner Origins #8',
           summary: 'Vansinnig Nexus-4 som terroriserar både människor och replikanter tills Asa dödar honom.',
           bio: [
             'Filip är den mordiska Nexus-4-replikanten som Cal och Asa söker efter från #8. Han attackerar bland andra Nia när Asa och Nia möts på nytt.',
-            'I #9 terminerar Asa honom, men Stahls storanfall mot Sektor 6B pågår redan.'
+            'I #8 går Cal och Asa efter honom när han attackerar Nia, och Asa dödar honom genom att halshugga honom, innan Tyrell-spinners med Stahl anländer (Origins #8).'
           ]
         },
         {
@@ -904,29 +880,113 @@
       ],
 
       locations: [
-        { id: 'tyrell-hq', name: 'Tyrell Corporation', type: 'FÖRETAG // HÖGKVARTER', sector: 'Los Angeles', firstAppearance: '#1',
-          description: 'Bioteknikbolaget som tagit robotar till Nexus-fasen. Här hittas Lydia Kine död i sitt låsta laboratorium, och härifrån rymmer en Nexus-5.' },
-        { id: 'lapd', name: 'LAPD', type: 'MYNDIGHET // POLISKÅR', sector: 'Los Angeles', firstAppearance: '#1',
-          description: 'Los Angeles polis. Cal utreder här Lydias död, men korrupta sergeanter som Gutman blundar för det som inte passar.' },
-        { id: 'kine-apartment', name: 'Lydia Kines lägenhet', type: 'PLATS // BOSTAD', sector: 'Los Angeles', firstAppearance: '#3',
+        { id: 'tyrell-hq', cat: 'foretag', name: 'Tyrell Corporation', type: 'FÖRETAG // REPLIKANTTILLVERKARE', sector: 'Los Angeles', firstAppearance: '#1',
+          description: 'Högteknologiskt företag som främst tillverkar androider, så kallade replikanter. Bolaget är baserat i Los Angeles och uppkallat efter grundaren Eldon Tyrell. Bolagets slogan är More human than human. I Origins (2009) är Tyrells högkvarter platsen där Lydia Kine hittas död, och Cal Moreaux är den förste utomstående som släpps in. Ilora Stahl leder Excel Program, bolagets projekt för att ersätta yrken som lärare med replikanter, och Nexus-5-projektet utvecklas under Dr. Charles Edevane. Efter Slaget om Sektor 6B hjälper Tyrell till att bilda LAPD:s Blade Runner Unit, som i praktiken får bolagets finansiering och inflytande (Origins #1, #10, #12).',
+          sections: [
+          { title: 'Högkvarter (2019)', paras: ['År 2019 har bolaget sitt högkvarter i två stora, pyramidliknande byggnader i utkanten av Los Angeles, med hissar som löper längs utsidan. Eldon Tyrells enorma kontor har ett stort automatiskt skydd som sänks med en knapptryckning, och där finns en animoid-uggla som husdjur.'] },
+          { title: 'Efter Eldon Tyrell', paras: ['I november 2019 besöker Blade Runnern Rick Deckard bolaget för att utföra ett Voight-Kampff-test på Rachael, en experimentell replikant och Tyrells assistent. Roy Batty, ledare för en grupp förrymda replikanter, övertalar J.F. Sebastian, genetiker på bolaget, att ta honom till Tyrells våning högst upp med förevändning om ett schackdrag i partiet mellan Sebastian och Tyrell. Där dödar Roy Tyrell när denne säger att han inte kan förlänga hans liv. Eldon Tyrells brorsdotter Lilith Tyrell ärver bolaget.', 'År 2020 utvecklar bolaget Nexus-8-replikanter med livslängd som en människas. Mänskligheten förklarar därför replikanter som ett hot mot sin existens och börjar jaga dem i massor. En underjordisk rörelse för replikanternas frihet planerar att förstöra Tyrells databas över registrerade replikanter för att stoppa folkmordet, och Nexus-8-replikanterna Iggy Cygnus och Trixie genomför planen. Tyrell-teknikern Ren Dus sympatiserar med replikanterna och styr om en testrobot så att den detonerar över Los Angeles och orsakar ett omfattande strömavbrott (Blackout), medan Iggy och Trixie förstör Tyrells servrar med en kapad bränslelastbil. Trixie dödas i en handgemäng med vakter.'] },
+          { title: 'Nedgång och Wallace', paras: ['Efter Blackout och förbudet mot replikanter går bolaget i konkurs, och dess tillgångar köps av Canaan Corporation. År 2026 är det övergivna högkvarteret ockuperat av skvattare och vetenskapsmannen Fost, som tycks tro att bolaget fortfarande är i drift.', 'År 2028 köps resterna av bolaget av Wallace Corporation, som återupptar arbetet med replikanter. I oktober 2032 har högkvarterets byggnader återuppbyggts efter att ha förfallit till ruiner under mitten av 2020-talet. Eldon Tyrells privata rum lämnades orört av Wallace som ett minnesmärke över Tyrells övermod.'] }
+        ] },
+        { id: 'lapd', cat: 'myndighet', name: 'Los Angeles Police Department (LAPD)', type: 'MYNDIGHET // POLISKÅR', sector: 'Los Angeles', firstAppearance: '#1',
+          description: 'Los Angeles polismyndighet (LAPD, även LPD) med säte i Los Angeles, Kalifornien. LAPD hyste en Blade Runner-enhet. Myndigheten ville skydda staden, ibland hela världen, från både inhemska och galaktiska hot. Poliser patrullerade och övervakade hela staden varje dag för att se till att regler följdes och att medborgarna var trygga, och de använde personliga spinners för att sväva runt och leta efter hot eller märklig aktivitet. I Origins är Cal Moreaux detektiv och Peter Gutman sergeant (Origins #1).',
+          sections: [
+          { title: 'Blade Runner-avdelningen', paras: ['Från 2009 rekryterade LAPD Blade Runners för att pensionera avhoppade eller återvändande replikanter från off-world-kolonierna. De arbetade annorlunda än detektiver och poliser, på behovsbasis: när LAPD fick besked om en avhoppad replikant kallades Blade Runners in för att spåra och pensionera den enligt order.', 'I Origins bildas Blade Runner Unit två månader efter Nias död, med Cal som första medlem. Enheten svarar inför Stahl, och Tyrell har en stor roll (Origins #12).'] },
+          { title: 'Högkvarter', paras: ['Omkring 2019 var LAPD:s högkvarter en skyskrapa med en rund byggnadskropp. Taket var sjuhörnigt och hade flera indragbara landningsplattor för spinners. År 2029 angreps byggnaden av en grupp replikantrevolutionärer ledda av Yotun och stod i lågor efteråt.', 'År 2032 hade LAPD flyttat till en annan byggnad med rektangulär form som kulminerade i en monolitisk, omvänd pyramid av ansiktslös betong. Ena sidan var målad med LAPD i enorma, flera våningar höga bokstäver. Även den nya byggnaden hade indragbara landningsplattor på taket, och den användes fortfarande 2049.'] }
+        ] },
+        { id: 'kine-apartment', cat: 'plats', name: 'Lydia Kines lägenhet', type: 'PLATS // BOSTAD', sector: 'Los Angeles', firstAppearance: '#3',
           description: 'Här förvaras Lydias teckningar av Asa. Cal ställer Asa mot väggen här i #4 och jakten sträcker sig vidare till ett museum.' },
-        { id: 'la-plume-sauvage', name: 'La Plume Sauvage', type: 'PLATS // BAR', sector: 'Los Angeles', firstAppearance: '#1',
-          description: 'Divinas bar i Los Angeles, där Cal är stamgäst. Här sätts Marcus och den felfungerande Arnault i säkerhet. Stahls anfall lämnar stället i spillror (#9), och efter Nias död ger Divina skydd åt flyktingreplikanter här (#12).' },
-        { id: 'the-slums', name: 'Slummen (Sektor 6B)', type: 'OMRÅDE // STADSDEL', sector: 'Los Angeles', firstAppearance: '#6',
+        { id: 'la-plume-sauvage', cat: 'plats', name: 'La Plume Sauvage', type: 'PLATS // BAR', sector: 'Los Angeles', firstAppearance: '#1',
+          description: 'Bar i Los Angeles som ägs av Divina, som också uppträder med dragshow där. Cal är stamgäst och berättar här om Lydia Kine-fallet, varpå Divina försöker avråda honom från att ta anställning hos Tyrell (Origins #1). Marcus tas hit för sin säkerhet och gör småjobb åt Divina (Origins #4–#5), och den felfungerande Arnault förs hit av Cal och Asa (Origins #5). Stahls anfall lämnar stället i oordning, och Marcus förbjuds komma in (Origins #9). Efter Nias död ger Divina skydd åt flyktingreplikanter här (Origins #12).' },
+        { id: 'the-slums', cat: 'stad', name: 'Slummen (Sektor 6B)', type: 'OMRÅDE // STADSDEL', sector: 'Los Angeles', firstAppearance: '#6',
           description: 'En eftersatt och bortglömd del av Los Angeles, Cals hemtrakter och landsförvisningsplats, Sektor 6B. Här möter han Carlisles grupp i #6 och får veta vem Nexus-5:an är i #7.' },
-        { id: 'kalanthia', name: 'Kalanthia', type: 'PLATS // OFF-WORLD-KOLONI', sector: 'Off-world', firstAppearance: '#1',
-          description: 'Off-world-koloni där en blodig belägring 2007 involverade replikanter. Cal var med och bär PTSD därifrån.' },
-        { id: 'blade-runner-unit', from: 12, name: 'LAPD Blade Runner Unit', type: 'MYNDIGHET // POLISENHET', sector: 'Los Angeles', firstAppearance: '#12',
+        { id: 'kalanthia', cat: 'varld', name: 'Kalanthia (Calantha)', type: 'KOLONI // OFF-WORLD', sector: 'Off-world', firstAppearance: '#1',
+          description: 'Off-world-koloni, även stavad Calantha. År 2007 belägras kolonin av styrkor med stöd från Tyrell Corporation. Bolaget förser en grupp soldater, bland dem Cal Moreaux och kaptenen Avery, med en låda som innehåller två individer som eliminerar de återstående fientliga styrkorna (Origins #1). Kalanthia förvandlas snart till ett helvete där replikanter dör i massor åt megakorporationerna, som noterar förlusterna med likgiltighet. Cal blir kvar där in i 2008 (Origins #10), och Avery dödas av en replikant i off-world-kolonierna. Meads och Stix trupp förråds av sin befälhavare i en Kalanthia-konfliktzon (Tokyo Nexus #1, #5).',
+          later: [
+            'Iggy Cygnus är en stridsreplikant som deltar i striderna på Kalanthias fält. Efter ett våldsamt möte hittar han en död fiende, kollar den dödes högra öga och upptäcker att även fienden var en replikant av Nexus-serien. År 2022 berättar han det för replikanten Trixie och liknar de båda sidorna vid leksakssoldater i en sandlåda.',
+            'År 2049 nämns Kalanthia av Blade Runnern K, som förhör Sapper Morton i hans hem. K ser Sappers verktygsväska och säger att sådana bara delas ut till militären, till Nexus-8-stridsmodeller i krigszoner som Kalanthia, och tillägger att det måste ha varit brutalt.'
+          ] },
+        { id: 'blade-runner-unit', cat: 'myndighet', from: 12, name: 'LAPD Blade Runner Unit', type: 'MYNDIGHET // POLISENHET', sector: 'Los Angeles', firstAppearance: '#12',
           description: 'Specialenhet inom LAPD som bildas två månader efter slaget om Sektor 6B, med Cal som första medlem. I praktiken övervakas och finansieras den av Tyrell.' },
-        { id: 'tokyo', work: 'tokyo', name: 'Tokyo', type: 'PLATS // STAD', sector: 'Japan', firstAppearance: 'Tokyo Nexus #1',
+        { id: 'tokyo', cat: 'stad', work: 'tokyo', name: 'Tokyo', type: 'PLATS // STAD', sector: 'Japan', firstAppearance: 'Tokyo Nexus #1',
           description: 'Skådeplats för Tokyo Nexus (2015). Skådeplats för Tokyo Nexus (2015). En neonstad med Yakuza-klaner, Tyrell och Cheshire, där Mead och Stix verkar som olicensierade detektiver, bland de bortglömda wasureru.' }
 ,
-        { id: 'cheshire', work: 'tokyo', from: 1, name: 'Cheshire Group', type: 'FÖRETAG // SKUGGBOLAG', sector: 'Tokyo', firstAppearance: 'Tokyo Nexus #1',
+        { id: 'cheshire', cat: 'foretag', work: 'tokyo', from: 1, name: 'Cheshire Group', type: 'FÖRETAG // SKUGGBOLAG', sector: 'Tokyo', firstAppearance: 'Tokyo Nexus #1',
           description: 'Hemligt rivaliserande bolag (yami kigyo), finansierat av en Yakuza-familj. Utvecklar egna stridsreplikanter och vill skapa en ny generation. Tyrell vill krossa dem.' },
-        { id: 'undercity', work: 'tokyo', from: 8, name: 'Undercity', type: 'PLATS // UNDERJORD', sector: 'Tokyo', firstAppearance: 'Tokyo Nexus #8',
+        { id: 'undercity', cat: 'stad', work: 'tokyo', from: 8, name: 'Undercity', type: 'PLATS // UNDERJORD', sector: 'Tokyo', firstAppearance: 'Tokyo Nexus #8',
           description: 'Tokyos underjordiska samhälle för de fattiga och bortglömda, där Stix konfronterar Rumiko.' },
-        { id: 'boyle-heights', name: 'Boyle Heights', type: 'OMRÅDE // STADSDEL', sector: 'Los Angeles', firstAppearance: '#1',
-          description: 'Stadsdel i Los Angeles. År 2009 deltar Cal i en utredning här. När han kallas till möte med Sgt. Gutman gissar han felaktigt att Boyle Heights-fallet ska diskuteras (Origins #1).' }
+        { id: 'boyle-heights', cat: 'stad', name: 'Boyle Heights', type: 'OMRÅDE // STADSDEL', sector: 'Los Angeles', firstAppearance: '#1',
+          description: 'Stadsdel i Los Angeles. År 2009 deltar Cal i en utredning här. När han kallas till möte med Sgt. Gutman gissar han felaktigt att Boyle Heights-fallet ska diskuteras (Origins #1).' },
+        { id: 'california', cat: 'land', name: 'Kalifornien', type: 'DELSTAT // USA', sector: 'USA (västkusten)', firstAppearance: '#1',
+          description: 'Delstat vid USA:s västkust, där Los Angeles ligger. Bosättningar i delstaten är bland andra Edens, Long Beach, Los Angeles, San Diego, San Francisco, Santa Barbara, Ventura, Westlake Village och Whittier.',
+          later: ['Enligt Blade Runner 2049 är mycket av delstaten år 2049 en öde ödemark med några få utspridda bosättningar och gårdar på landsbygden.'] },
+        { id: 'usa', cat: 'land', name: 'USA (Amerikas förenta stater)', type: 'LAND // JORDEN', sector: 'Nordamerika', firstAppearance: '#1',
+          description: 'Stor nation på planeten Jorden, där Kalifornien och Los Angeles ligger. Landet har en historia av slaveri. På 1800-talet hjälper slaveriets motståndare till att skapa Underground Railroad, som hjälper slavar till frihet. Senare tillämpar landet rassegregation mellan svarta och vita medborgare.',
+          later: [
+            'År 2019 är världen mer globaliserad än någonsin och plågas av problem som klimatförändringar och trångboddhet. Så är det även i USA, vilket syns tydligast i storstäder som Los Angeles. För att lätta på trycket uppmuntras många invånare att emigrera till off-world-kolonierna, och reklamblimpar lovar landet en ny chans.',
+            'År 2049 är läget fortfarande dystert. Vissa områden är helt övergivna, laglösa och förfallna, och det mesta av befolkningen är samlad i tätbefolkade städer. Svält och social oro är vanligt, liksom tillfälliga störningar på grund av replikanter, som är en mycket omstridd fråga.'
+          ] },
+        { id: 'los-angeles', cat: 'stad', name: 'Los Angeles', type: 'STAD // KALIFORNIEN', sector: 'Kalifornien', firstAppearance: '#1',
+          description: 'Storstad i delstaten Kalifornien, USA. År 2019 hyser staden Tyrell Corporation och är en blomstrande metropol, så tätt packad med byggnader och skyskrapor att naturligt solljus ofta knappt syns. Många byggnader är förfallna, ett exempel är Bradbury Apartments. I Origins (2009) är det här LAPD, Tyrells högkvarter, La Plume Sauvage och slummen finns.',
+          sections: [
+          { title: 'Styre', paras: ['Maurice Kolvig är guvernör över Los Angeles tills han dör i november 2019. År 2029 är Chen stadens borgmästare, tills hon dör. Det är inte samma Chen som rättsläkaren Dr. Chen i Origins #1. Senast 2036 har staden anställt en grupp lagstiftare.'] },
+          { title: 'Polis', paras: ['Stadens främsta polisorganisation är Los Angeles Police Department (LAPD), som bland annat har en Blade Runner-enhet.'] },
+          { title: 'Sektorer (2037)', paras: ['Staden var 2037 indelad i nitton sektorer. Här är några av dem och deras mest kända platser.',
+            '<strong class="text-slate-100">Sektor 1 – Nöjesdistriktet:</strong> La Plume Sauvage, Downtown (1A), Lydia Kines lägenhet (1B), Nightclub Row, The Snake Pit, Early Q, Metropolis, Red Light District, Happy Jack’s Casino, Paradise Evolution, Kumite, skönhetssalonger (Bright Eyes Beauty Salon, Aphrodite, Roxbox), Rag Row, Magazine Mile (KILL Magazine) och A & B Sports Arena.',
+            '<strong class="text-slate-100">Sektor 2 – Konstdistriktet:</strong> Hysteria Hall, Arcade, Multiplex, Crazy Legs Larry Used Autos samt University of Los Angeles med dess sjukhus.',
+            '<strong class="text-slate-100">Sektor 3 – Uptown:</strong> Spencer Grigorians bostad.',
+            '<strong class="text-slate-100">Sektor 4 – Industridistriktet:</strong> Chinatown (The Snake Pit, White Dragon, Ona Bar, Shanghai Export & Import, Hutong Alley), DNA Row (Eyeworks, Dermo Design, MirrorWare Corporation, Atinko Biowares, Nekko Corporation), Hawker’s Circle (Kingston Kitchen, Runner Surplus), Piss Alley (Howey Lee’s, Karma Bar, Kabukicho Arcade) och Animoid Row (Van Ness Pet Hospital, The Fish Ladies, Runciters Zoological, The Dragonfly, Prawn Shop & Aquatic Emporium, Abdul Ben Hassan’s Reptiles, The Aurelian’s Shop). Undersektor 4A rymmer ett replikantgömställe. Undersektor 4B rymmer slummen, Wallace HQ, Lilith Memory Lab och The Safehouse.',
+            '<strong class="text-slate-100">Sektor 5 – Centrala distriktet:</strong> LAPD Headquarters, Courthouse, City Hall, GBS News, Independent Sentinel, Little Tokyo Shopping District (White Dragon Noodle Bar, Burger Burger Burger, Shinjuku Alley, Vending Mall, Edo Megastore), Bar District (Naplopo, Bibi’s Bar, Level 44), LAPD Housing (Burt Jackson Block, Venderton Gardens, Black’n’Blue Bar), Leah’s Apartment, Doc Badger’s Pawn Shop och Metrokab Dispatch.',
+            '<strong class="text-slate-100">Sektor 6:</strong> Kindred Elementary School. Undersektor 6B rymmer All Caps.',
+            '<strong class="text-slate-100">Sektor 9 – Kommersiella distriktet:</strong> Bradbury Apartments, Enzo’s Garage, Fashion District (Razdora Eatery, Markova Ballroom, Ogilvy’s Auction), Financial District (LA Stock Exchange, Walton Gardens, Shaw Financial), Grand Central Market (Wakasani’s Seafood, Mumbai Spice Co, Walter & Knecht Antique Books), LA Central Library, Retirement Row, LA Viaduct och en övergiven tunnelbanestation. Undersektor 9AB rymmer La Plume Sauvage.',
+            '<strong class="text-slate-100">Sektor 12 – LAX Spaceport:</strong> Los Angeles Interstellar Spaceport, Warehouse District (Maeve’s Bar) och Sea Wall Docks.',
+            '<strong class="text-slate-100">Sektor 19:</strong> Undersektor 19C rymmer Lydia Kines lägenhetshus.',
+            '<em>Obs: Olika verk placerar La Plume Sauvage i sektor 1 och undersektor 9AB, och Lydia Kines lägenhet i undersektor 1B och 19C. Listan är dessutom förkortad.</em>'
+          ] }
+        ],
+          later: [
+            'År 2037 har stadens gränser växt till San Francisco och ruinerna av San Diego. Med över 30 miljoner invånare har staden nitton sektorer. Trångboddheten består 2049 trots att många flyttat till off-world-kolonierna, och stora delar av staden har kroniska strömavbrott. Klimatförändringarna har dessutom orsakat omfattande översvämningar, så Sepulveda Sea Wall byggs för att hindra havet från att svälja staden.'
+          ] },
+        { id: 'edens', cat: 'stad', name: 'Edens', type: 'BYGD // KALIFORNIEN', sector: 'Kalifornien', firstAppearance: 'Blade Runner 2029 #10',
+          description: 'Bygd i bergen i Kalifornien där Eldon Tyrell växer upp fattigt i en stuga.' },
+        { id: 'whittier', cat: 'stad', name: 'Whittier', type: 'STAD // KALIFORNIEN', sector: 'Kalifornien', firstAppearance: '#1',
+          description: 'Bosättning i Kalifornien som nämns i Origins #1. Källorna ger inte mer om platsen.' },
+        { id: 'earth', cat: 'varld', name: 'Jorden (Terra)', type: 'VÄRLD // PLANET', sector: 'Jorden', firstAppearance: '#1',
+          description: 'Människornas hemplanet, styrd av FN. På 1980-talet har jordens regeringar till stor del förstörts av korruption, och flera länder har upphört att finnas. Megakorporationer tar över städerna, varav många växer till megastäder, och FN byggs upp på nytt för att sköta världsomspännande lagar. Miljön är samtidigt dömd av krig, föroreningar och försummelse, vilket ger matbrist och hot om att organiskt liv dör ut. Planer läggs för att emigrera, vilket leder till replikanterna och Off-World Emigration Program, som under sent 1990-tal bosätter Mars och jordens måne. Emigrationen är begränsad till dem som har råd och klarar mentala och fysiska tester. Replikanter som flyr och återvänder hit jagas av Blade Runner Units, med order att döda dem.',
+          later: [
+            'Många som stannar kvar uppmuntras att emigrera, och replikanter förbjuds på jorden efter en myteri av ett Nexus-6-stridsteam 2018. Hatet mot replikanter ökar från slutet av 2019, när Roy Batty leder en flykt från off-world-kolonierna och dödar Tyrell Corporations grundare Eldon Tyrell.',
+            'När databasen över replikantregistret läcker ut börjar människosupremacister jaga och döda replikanter över hela jorden. Det kulminerar i Blackout i maj 2022, som förstör planetens digitala teknik och orsakar ekonomisk kollaps, så att befolkningen vänder sig till analog teknik. FN inför lagen Replicant Prohibition Act och bildar Replicant Underground Task Force, som utökar Replicant Detections mål att utrota replikantlivet på jorden.',
+            'År 2025 erbjuder Wallace Corporation en lösning på matbristen genom att dela patent på jordbruksbioreaktorer och syntetiskt protein utan föroreningar från den giftiga jorden. Bolaget återför även digital teknik via Wallace Datalink Network.',
+            'Förbudet mot replikanter hävs 2036 när Nexus-9 introduceras. År 2049 bor många människor fortfarande kvar på den överbefolkade planeten, trots trycket att lämna den.'
+          ] },
+        { id: 'offworld', cat: 'varld', name: 'Off-world-kolonierna', type: 'KOLONIER // OFF-WORLD', sector: 'Utanför jorden', firstAppearance: '#1',
+          description: 'Mänskliga bosättningar utanför jorden, till exempel Kalanthia. Kolonierna börjar etableras på 1990-talet, först på jordens måne och Mars, och använder replikanter som slavarbetare. Replikanter används här också i farliga strider och koloniseringar. Avery dödas av en replikant i kolonierna (Origins #5).',
+          later: [
+            'År 2018 genomför ett Nexus-6-stridsteam ett uppror, vilket leder till att replikanter förbjuds på jorden. Vid slutet av 2019 har bland annat kolonierna Dominguez och Shimata etablerats, och människor på jorden uppmuntras att emigrera. Det sker med aggressiv reklam från Shimago-Dominguez Corporation, som lovar äventyr, möjligheter och ekonomiska och personliga förmåner, bland annat en gratis replikant åt varje kolonist. Planetary Development Organization fortsätter med liknande reklam så sent som 2032.',
+            'Ana Stellines adoptivföräldrar flyttar off-world och lämnar henne kvar på jorden på grund av hennes försvagade immunförsvar. År 2049 finns ytterligare nio kolonier, vilket frustrerar Niander Wallace, som vill se mänskligheten snabbt sprida sig över stjärnorna.'
+          ] },
+        { id: 'heidecker-vostro', cat: 'foretag', name: 'Heidecker-Vostro', type: 'FÖRETAG // KONGLOMERAT', sector: 'Okänt', firstAppearance: '#1 (nämnd)',
+          description: 'Affärskonglomerat med andelar inom gruvindustrin och hälsoindustrin. Nämns i Origins #1.' },
+        { id: 'carlisle-group', cat: 'grupp', name: 'Carlisles grupp', type: 'GRUPP // SLUMMEN', sector: 'Slummen (Lindon)', firstAppearance: '#6', description: 'Namnlös grupp i slummen ledd av Carlisle, med Desiree bland medlemmarna. De håller till på baren All Caps i Lindon. Carlisle skyller Tyrell Corporation för att hans bror Eason försvunnit, och gruppen tror därför att Cal har förrått dem till Tyrell. I #6 tar de Cal till fånga och Carlisle slår honom nästan till döds, tills Cal får förklara att han inte är fienden (Origins #6). Desiree leder senare Cal till Nexus-5:an (Origins #7).' },
+        { id: 'nia-group', cat: 'grupp', name: 'Nias replikantgrupp', type: 'GRUPP // REPLIKANTER', sector: 'Sektor 6B', firstAppearance: '#7', description: 'Namnlös liten grupp replikanter som Nia, Nexus-5:an, har väckt ur tjänst till självmedvetenhet och frihet, och som vill börja ett nytt liv i Sektor 6B (Origins #7). Isaac hör till dem. Gruppen drabbas av Filips attacker och av Stahls anfall mot slummen, där flera går förlorade (Origins #8–#9). Nia leder gruppen till sin död (Origins #11).' },
+        { id: 'snake-pit', cat: 'plats', name: 'The Snake Pit', type: 'PLATS // BAR', sector: 'Los Angeles (Sektor 4, Chinatown, eller Sektor 1, Nightclub Row)', firstAppearance: '#2 (nämnd)',
+          description: 'Bar i Chinatown-distriktet i Fjärde sektorn, eller vid Nightclub Row i Första sektorn, i Los Angeles. Källorna är oeniga om var den ligger. Stället har öppnat senast 2009 och nämns i Origins #2.',
+          later: [
+            'År 2019 ägs The Snake Pit av Taffey Lewis, och en av flera bartendrar är Louie. Replikanten Zhora, som flytt från off-world-kolonierna, får arbete som dansös på klubben. Gordo Frizz uppträder regelbundet med stå upp-komik där. När Rick Deckard pensionerar Zhora ger det stället fler kunder. Klubben är fortfarande öppen 2037 och ägs fortfarande av Lewis.'
+          ] }
+      ],
+
+      objects: [
+        { id: 'pk-d-5223', aliases: ['Blaster'], name: 'Pfläger-Katsumata Series D 5223', type: 'OBJEKT // VAPEN', firstAppearance: 'Blade Runner (1982)',
+          description: 'Pfläger-Katsumata Series D 5223 (PK-D 5223 eller bara PK-D), med öknamnet Detective Special, är en typ av blaster som är standardvapen för LAPD:s Blade Runner Unit.',
+          sections: [
+          { title: 'Historia', paras: ['Rick Deckard bär en PK-D 5223 när han arbetar som Blade Runner i november 2019. Han använder den för att pensionera Zhora och får den utslagen ur handen kort därpå när Leon attackerar honom. Rachael plockar upp den och räddar Deckard genom att skjuta Leon i huvudet. Deckard har fortfarande vapnet 2049 när han gömmer sig i Las Vegas. Deckards samtida Blade Runners Dave Holden och Ray McCoy bär också PK-D 5223 2019.', 'Trots att Pfläger-Katsumata Series D FKM890 introduceras före 2037 föredrar vissa Blade Runners fortfarande PK-D 5223.'] }
+        ] },
+        { id: 'spinner', name: 'Spinner', type: 'OBJEKT // FORDON', firstAppearance: 'Origins #2',
+          description: 'Typ av flygande fordon som används av Los Angeles Police Department, och av civila och företag som har råd med dem. Polisen använder spinners flitigt för att övervaka befolkningen, och fordonen kan både köra på marken och flyga i luften. I Origins attackeras spinnern med Stahl och Marcus (#2), Tyrell-spinners ledda av Stahl anländer till slummen (#8), och Stahl flyr i en spinner efter anfallet (#9).',
+          sections: [
+          { title: 'Historia', paras: ['I november 2019 används spinners av polisen för transport och övervakning. Gaff använder en för att ta sig runt i Los Angeles, med Rick Deckard som passagerare vid flera tillfällen.', 'År 2049 har spinnerns design förändrats avsevärt. Officer K använder en som hans arbetsgivare LAPD försett honom med, med uppdaterade elsystem och en autonom drönare med kanontorn. Wallace Corporation använder också spinners, med egna varianter. När Deckard grips av bolaget används en större, mer civil spinner med baksäten för att föra honom till rymdhamnen i Los Angeles. K:s spinner strider mot konvojen av Wallace-spinners, och K använder sin kanon för att skjuta ner eskorterna och sätta den större spinnern med Deckard ur spel.'] },
+          { title: 'Funktion', paras: ['Spinners flyger med hjälp av aerodynturbiner. Utöver turbinerna har modellen Detective Special 294-02 även en vanlig förbränningsmotor och vektorstrålmotorer.'] }
+        ] }
       ],
 
       events: [
@@ -944,14 +1004,67 @@
             grupper: [{ name: 'Heidecker-Vostro', note: 'nämnd' }, { name: 'Los Angeles Police Department' }, { name: 'Tyrell Corporation' }],
             foremal: [{ name: 'Blaster' }]
           } },
-        { id: 'ev-2', issue: '#2', year: 2009, title: 'Spinnern attackeras', description: 'Tyrell hämtar Marcus från polisstationen, men färden slutar i en attack och krasch, och Marcus räddas av en replikant.' },
-        { id: 'ev-3', issue: '#3', year: 2009, title: 'Asa är Lydia', description: 'Räddaren visar sig vara Asa, en replikant med Lydias medvetande. Stahl hittar filer som avslöjar att Lydia upptäckt medvetandeöverföring.' },
-        { id: 'ev-4', issue: '#4', year: 2009, title: 'Jakten på museet och Effies död', description: 'Cal ställer Asa i Lydias lägenhet och jagar honom till ett museum, där Effie skjuts ihjäl av Stahl. Cal och Asa går samman.' },
-        { id: 'ev-5', issue: '#5', year: 2009, title: 'Arnaults död', description: 'Cal har lämnat LAPD men sitter fast hos Tyrell. Han och Asa stoppar den felfungerande Arnault, som dör inom timmar. Stahl konfronteras av Cal på sjukhuset.' },
+        { id: 'ev-2', issue: '#2', year: 2009, title: 'Spinnern attackeras', description: 'Cal och Marcus flyr undan en övermänsklig angripare. Cal tvivlar på självmordet på bårhuset, Marcus tas av Tyrell, och spinnern attackeras och Marcus räddas av angriparen.',
+          plot: [
+            'Replikanter är överlägsna i styrka och smidighet och skapas för att användas som slavarbetare off-world, eller i farliga strider och vid kolonisering av andra planeter. På jorden har Nexus-4 nu anpassats för samhällets eliter, för industri- och tjänstearbete, men Tyrell Corporation fortsätter experimentera med ytterligare förbättringar, eftersom framsteg inte stannar för någon.',
+            'Lydia Kines till synes självmord har konstaterats vara mord, begånget av en replikant, och LAPD-detektiv Cal Moreaux spårar den förmodade mördaren: en Nexus-5-prototyp. När Cal kommer hem väntar Lydias bror Marcus på honom. Precis när Marcus uttrycker sina misstankar mot Tyrell attackeras de av en fiende med övermänsklig styrka, och Cal och Marcus flyr från lägenheten.',
+            'Under tiden försöker Effie komma åt Lydias filer, men får av Stahl veta att Lydia förstört alla sina filer före sin död. Innan hon lämnar frågar Stahl Effie om allt som Lydia kan ha delat med henne.',
+            'På stationen undersöker Cal Lydias kropp på bårhuset. Till sergeant Gutmans stora missnöje uttrycker han tvivel på självmordet, eftersom Lydias brutna kotor inte stämmer med de skador en snara brukar ge. När Cal lämnat bårhuset upptäcker han att Tyrell-personal tagit med sig Marcus från stationen. På vägen därifrån attackeras spinnern med Stahl och Marcus av någon som sedan kommer undan vraket oskadd.',
+            'Cal träffar Effie på Nemo’s Diner i slummen. Hon berättar att Tyrell hela tiden krävde uppgraderingar av Nexus-5, trots att hon först trodde att produktionen skulle sluta vid Nexus-4. Det gav modellen en gemensam besatthet, en önskan om optimering. Cal undrar varför replikanter skapades så lika människor, medan Marcus räddas ur spinnern av angriparen.'
+          ],
+          appearances: {
+            individer: [{ id: 'asa' }, { id: 'gutman' }, { id: 'lydia-kine', note: 'nämnd' }, { id: 'markus-kine' }, { id: 'effie-koropey' }, { id: 'cal-moreaux' }, { id: 'ilora-stahl' }],
+            platser: [{ name: 'Kalifornien' }, { name: 'Jorden' }, { name: 'Los Angeles' }, { name: 'Nemo’s Diner' }, { name: 'The Snake Pit', note: 'nämnd' }, { name: 'USA' }],
+            grupper: [{ name: 'Los Angeles Police Department' }, { name: 'Tyrell Corporation' }],
+            foremal: [{ name: 'Blaster' }, { name: 'Spinner' }]
+          } },
+        { id: 'ev-3', issue: '#3', year: 2009, title: 'Asa är Lydia', description: 'Marcus kidnappas av Stahl men räddas av Asa, en levande form av hans syster Lydia. Stahl hittar filer om transferens hos Effie, och Cal ställer Asa mot väggen i Lydias lägenhet.',
+          plot: [
+            'På jorden har Nexus-4 nu anpassats för samhällets eliter, för industri- och tjänstearbete, men Tyrell fortsätter experimentera med förbättringar, eftersom framsteg inte stannar för någon. Lydia Kines till synes självmord har konstaterats vara mord, begånget av en replikant, och LAPD-detektiv Cal Moreaux spårar den förmodade mördaren: en Nexus-5-prototyp.',
+            'Cal är nu misstänksam mot Tyrell efter en nyligen genomförd replikantattack. Han och Lydias bror Marcus återvänder till LAPD, där Marcus kidnappas av Tyrells Ilora Stahl. Cal ger sig snabbt av för att förhöra och skydda Lydias protegé Effie, medan Marcus räddas från Stahl av en förrymd replikant som tycks märkligt bekant.',
+            'Stahl överlever attacken mot sin spinner och beordrar en sanering av vraket. Marcus och hans räddare, som avslöjas för honom som Asa, en levande form av hans syster Lydia, åker för att hämta en vän.',
+            'Stahl beordrar en grundlig utredning, och hennes assistent Osha hämtar henne till ett möte med Eldon Tyrell via videosamtal. Hemma hos Cal hör Effie honom prata i sömnen under en jobbig dröm, men han vill inte berätta om den. Hon kritiserar hans beslut att bli polis, eftersom han då bidrar till ett system som tidigare gjort honom orätt, och han svarar med att ifrågasätta vitsen med replikanter. Cal vill fortsätta spåra Nexus-5:an, medan Effie tänker hämta en delad datormapp mellan henne och Lydia som belastar Tyrell. Cal menar att sådan information inte ändrar något och föreslår att de först lär sig hur Nexus-5:an kan elimineras. Effie håller inte med och går för att hämta filerna på egen hand.',
+            'Marcus, upprörd över att Lydia aldrig berättade för honom att hennes död var fingerad, följer med Asa till ett pierogistånd. Asa försöker återfå hans förtroende genom att minnas hur deras mor köpte sådan mat åt dem. Där ser de ståndets replikantkock bli misshandlad av sin ägare, men kocken slår tillbaka. Marcus, som vet att Lydia hjälpt till att utforma replikanter, blir förskräckt och tror nu att Asa bara är en simulering av hans syster. Han försöker gå för att berätta för Cal, men Asa stoppar honom och erbjuder sig att hitta Lydias teckningar från barndomen av Asa.',
+            'Effie kommer till sin lägenhet, där Stahl väntar och har kommit på Lydias planer på transferens. Samtidigt anländer Cal till Lydias lägenhet, där han attackeras av en grupp män. Asa kommer snart dit, och Cal håller honom under pistolhot.'
+          ],
+          appearances: {
+            individer: [{ id: 'asa' }, { id: 'lydia-kine', note: 'nämnd och avbildad' }, { id: 'markus-kine' }, { id: 'effie-koropey' }, { id: 'cal-moreaux' }, { id: 'osha' }, { id: 'ilora-stahl' }, { id: 'eldon-tyrell', note: 'nämnd' }],
+            platser: [{ name: 'Kalifornien' }, { name: 'Jorden' }, { name: 'Ewa’s Pierogis' }, { name: 'La Plume Sauvage' }, { name: 'Los Angeles' }, { name: 'Normandie' }, { name: 'USA' }, { name: 'Virgil' }],
+            grupper: [{ name: 'Los Angeles Police Department' }, { name: 'Tyrell Corporation' }],
+            foremal: [{ name: 'Spinner' }]
+          } },
+        { id: 'ev-4', issue: '#4', year: 2009, title: 'Jakten på museet och Effies död', description: 'Cal ställer Asa i Lydias lägenhet och jagar honom till ett museum, där Effie skjuts av Stahl. Cal får en vecka på sig att eliminera Nexus-5:an, och han och Asa går samman.',
+          plot: [
+            'På jorden har Nexus-4 anpassats för samhällets eliter, för industri- och tjänstearbete, men Tyrell fortsätter experimentera med förbättringar. Lydia Kines till synes självmord har konstaterats vara mord, begånget av en replikant, och Cal Moreaux spårar den förmodade mördaren: en Nexus-5-prototyp.',
+            'Effie har tagit sig in i Tyrells replikantprogram, medan en misstänksam Ilora genomsöker hennes lägenhet efter hemligheter som hon och Lydia delat. Hemligheten var väl bevarad, till och med för Effie: Lydia hade överfört sitt medvetande till en replikant vid namn Asa. Asa misslyckas med att övertyga Marcus om att han en gång var hans syster och går till Lydias lägenhet för att hämta bevis, men möts av Cal, som väntar där.',
+            'Cal jagar Asa från lägenheten upp på hustaken och sedan ner på gatan. Effie ser jakten från en taxi, lämnar taxin och försöker stoppa Cal, eftersom hon måste tala med honom.',
+            'Jakten leder in på ett museum, med Effie efter sig. Cal tappar Asa ur sikte, och Effie är nära att hinna ikapp honom men skjuts av Ilora, som ber Cal eliminera Nexus-5:an inom en vecka och hitta Marcus Kine. När Ilora gått, låter Cal Asa, som han vet har lyssnat någonstans, ta farväl av Effie. Medan Asa håller Effies kropp i sina armar bekräftar Cal att Asa är Lydia Kine men inte Nexus-5:an. De går samman för att hjälpa invånarna i slummen och ta hand om Nexus-5:an.',
+            'Cal, Marcus och Asa åker till La Plume Sauvage för att få hjälp av Divina att hålla Marcus säker. Cal går sedan till Gutman och säger att han kommit fram till att Lydias död var självmord. Under tiden, under Sektor 4-A, släpps två män in på ett hemligt möte där en kvinna välkomnar dem till revolutionen.'
+          ],
+          appearances: {
+            individer: [{ id: 'avery', note: 'nämnd' }, { id: 'asa' }, { id: 'divina' }, { id: 'gutman' }, { id: 'lydia-kine', note: 'nämnd' }, { id: 'markus-kine' }, { id: 'effie-koropey' }, { id: 'cal-moreaux' }, { id: 'nia', note: 'mänsklig kropp' }, { id: 'nia', note: 'replikant' }, { id: 'ilora-stahl' }],
+            platser: [{ name: 'Kalifornien' }, { name: 'Carolina', note: 'nämnd' }, { name: 'Jorden' }, { name: 'Kalanthia', note: 'nämnd' }, { name: 'La Plume Sauvage' }, { name: 'Los Angeles' }, { name: 'Museo della Città Perduta' }, { name: 'USA' }, { name: 'Venedig', note: 'nämnd' }],
+            grupper: [{ name: 'Los Angeles Police Department' }, { name: 'Tyrell Corporation' }],
+            foremal: [{ name: 'Blaster' }]
+          } },
+        { id: 'ev-5', issue: '#5', year: 2009, title: 'Arnaults död', description: 'Cal har lämnat LAPD i protest men är bunden av Stahls hot. Han och Asa stoppar den felfungerande Arnault, som dör inom timmar, och Stahl konfronteras av Cal på sjukhuset. På All Caps låses Cal in och attackeras.',
+          plot: [
+            'På jorden har Nexus-4 anpassats för samhällets eliter, för industri- och tjänstearbete, men Tyrell fortsätter experimentera med förbättringar, eftersom framsteg inte stannar för någon.',
+            'Den farliga, förrymda Nexus-5:an har nyligen dykt upp i slummen, Cal Moreauxs gamla kvarter. Tyrell-direktören Ilora Stahl sköt Effie, en junior bioingenjör, för att hon höll inne med information om Nexus-5-programmet. För att kontrollera Cal hotade Ilora att bränna ner slummen inom en vecka om han inte fångade den förrymda replikanten. Cal förstod hur djupt ruttenheten gick och lämnade kåren i protest mot det korrupta förhållandet mellan LAPD och Tyrell Corporation. Nu är han en egen agent, men fortfarande bunden till Nexus-5-uppdraget, och ber om hjälp av Asa, en replikant med Dr. Lydia Kines simulerade medvetande, eftersom tiden på Ilas hot håller på att ta slut.',
+            'Cal går till en lägenhet i centrum där replikanttjänaren Arnault bor. Han fruktar att Arnault fungerar fel, som andra replikanter som besökt samma marknad tidigare, och insisterar på att gå in. När Arnault förbereder sig för att attackera en av de boende bryter Asa genom fönstret och sätter honom ur spel. Arnault, som oavbrutet upprepar frågan varför, förs från hemmet till La Plume Sauvage.',
+            'Asa kan inte avgöra vad som är fel med replikanten, men Divina föreslår att Arnault kanske lider av en existentiell kris, trots att Nexus-4 saknar existentiellt tänkande. Efter att Cal gått för att rensa huvudet dör Arnault till slut. Asa försöker senare laga relationen till Marcus men kommer ingenstans. Asa och Divina funderar över situationen.',
+            'Cal går för att besöka Nia men avbryts av Stahl. Rasande sätter han henne på plats, och hon lämnar i hissen med en rynka i pannan när dörrarna stängs. Cal går sedan till slummen för att tala med Lindon och söka ledtrådar i fallet. Han hänvisas till baren All Caps, där han försöker få information av sin barndomsvän Desiree, men låses in i rummet och attackeras, för att skicka ett meddelande till Tyrell.'
+          ],
+          appearances: {
+            individer: [{ id: 'arnault' }, { id: 'avery', note: 'nämnd' }, { id: 'asa' }, { id: 'des' }, { id: 'divina' }, { id: 'lydia-kine', note: 'nämnd' }, { id: 'markus-kine' }, { id: 'effie-koropey', note: 'nämnd' }, { name: 'Lindon' }, { id: 'cal-moreaux' }, { id: 'nia', note: 'nämnd, mänsklig kropp' }, { id: 'nia', note: 'nämnd, replikant' }, { id: 'ilora-stahl' }],
+            platser: [{ name: 'All Caps' }, { name: 'Kalifornien' }, { name: 'Jorden' }, { name: 'Kalanthia', note: 'nämnd' }, { name: 'La Plume Sauvage' }, { name: 'Los Angeles' }, { name: 'USA' }],
+            grupper: [{ name: 'Los Angeles Police Department' }, { name: 'Tyrell Corporation' }],
+            foremal: [{ name: 'Spinner' }]
+          } },
         { id: 'ev-6', issue: '#6', year: 2009, title: 'Slummen och smittan', description: 'En ny Nexus-4 dödar sin ägare. Stahl möter Gutman, Asa och Marcus blir attackerade, och Cal misshandlas av Carlisles grupp i slummen.' },
         { id: 'ev-7', issue: '#7', year: 2009, title: 'Nexus-5:an är Nia', description: 'Cal följer upprorets spår till Sektor 6B och upptäcker att den förrymda Nexus-5:an är hans syster Nia. Hon har väckt andra replikanter och leder en liten grupp.' },
-        { id: 'ev-8', issue: '#8', year: 2009, title: 'Cal och Asa möter Nia', description: 'Nia attackerar Asa i raseri, Cal stryper honom nästan, och de enas om att jaga den mordiska Nexus-4:an Filip. Stahl anländer med Tyrell-spinners.' },
-        { id: 'ev-9', issue: '#9', year: 2009, title: 'Slaget om Sektor 6B', description: 'Stahl beordrar att allt motstånd ska elimineras. Cal, Asa och Nia räddar invånare, och Asa dödar Filip.' },
+        { id: 'ev-8', issue: '#8', year: 2009, title: 'Cal och Asa möter Nia', description: 'Nia attackerar Asa i raseri, Cal stryper honom nästan, och de går efter den mordiska Nexus-4:an Filip, som Asa dödar. Stahl anländer med Tyrell-spinners.' },
+        { id: 'ev-9', issue: '#9', year: 2009, title: 'Slaget om Sektor 6B', description: 'Stahls milis sätter slummen i brand. Asa och Nia slår tillbaka mot milisen, Cal och Isaac går efter Stahl, och Isaac skjuts till döds.' },
         { id: 'ev-10', issue: '#10', year: 2009, title: 'Nias ursprung', description: 'En tillbakablick visar Nia som lärare 2008 och hur Tyrell förde över hennes medvetande till en Nexus-5. Nia vill mörda Stahl, Cal motsätter sig det, och Eldon Tyrell kallar Stahl till svars.' },
         { id: 'ev-11', issue: '#11', year: 2009, title: 'Nia pensioneras', description: 'Nia och Desiree angriper sändningsstudion där Stahl intervjuas. Cal skjuter sin egen syster på hennes begäran.' },
         { id: 'ev-12', issue: '#12', year: 2009, title: 'Blade Runner Unit bildas', description: 'Två månader senare bildas LAPD:s Blade Runner Unit med Cal som förste medlem. Han lovar ta ner Stahl, medan Asa och Divina skyddar replikanter.' },
@@ -964,13 +1077,18 @@
       ],
 
       timeline: [
+        { id: 'era-00', from: 1, period: '1980- OCH 1990-TALET', eraTag: 'JORDEN', title: 'Jordens förfall och replikanternas födelse', description: 'Korruption, megakorporationer och en döende miljö leder till emigration och till att replikanter utvecklas.', details: [
+          'På 1980-talet har jordens regeringar till stor del förstörts av korruption, och flera länder har upphört att finnas. Megakorporationer tar över städerna, varav många växer till megastäder, och FN byggs upp på nytt för att sköta världsomspännande lagar.',
+          'Miljön är samtidigt dömd av krig, föroreningar och försummelse, vilket ger matbrist och hot om att organiskt liv dör ut. Planer läggs för att emigrera, vilket leder till utvecklingen av replikanter och Off-World Emigration Program.',
+          'Programmet bosätter Mars och jordens måne under sent 1990-tal. Emigrationen är begränsad till dem som har råd med den höga kostnaden och klarar mentala och fysiska tester.'] },
         { id: 'era-0', from: 1, period: 'TIDIGT 2000-TAL', eraTag: 'TYRELL', title: 'Tyrell tar robotar till Nexus-fasen', description: 'Tyrell Corporation utvecklar replikanter, nästan identiska med människor, som arbetar som slavar off-world.', details: [
           'Enligt inledningstexten i Origins avancerade Tyrell tidigt under 2000-talet robotarna till Nexus-fasen. Resultatet blev replikanter, varelser nästan identiska med människor.',
           'Replikanter användes off-world som slavarbetare i de farliga utforskningarna och koloniseringarna av andra planeter. På jorden fortsatte Tyrell experimentera med nya förbättringar.',
           'Vid 2009 finns bland annat Nexus-4-replikanter, som Arnault och Isaac, och Lydia Kine arbetar med en prototyp som blir Nexus-5 (Origins #1–#12).'] },
         { id: 'era-1', from: 1, period: 'ÅR 2007', eraTag: 'KALANTHIA', title: 'Belägringen av Kalanthia', description: 'En blodig replikantattack på off-world-kolonin Kalanthia. Cal Moreaux överlever.', details: [
           'En replikantattack på den off-world-koloni som kallas Kalanthia kostar många liv. Cal Moreaux är en av de överlevande och får PTSD av det han har varit med om (Origins #1).',
-          'Cals kapten Avery öppnar en låda från Tyrell som ska användas om allt annat misslyckas. Två individer släpps ut och eliminerar alla fientliga styrkor i närheten (Origins #1).'] },
+          'Cals kapten Avery öppnar en låda från Tyrell som ska användas om allt annat misslyckas. Två individer släpps ut och eliminerar alla fientliga styrkor i närheten (Origins #1).',
+          'Kalanthia förvandlas snart till ett helvete där replikanter dör i massor åt megakorporationerna, som noterar förlusterna med likgiltighet. Cal blir kvar där in i 2008 (Origins #10).'] },
         { id: 'era-k', work: 'tokyo', from: 1, period: 'FÖRE 2015', eraTag: 'TOKYO NEXUS', title: 'Meads trupp förråds', description: 'Mead och replikanten Stix lämnas att dö av sin egen befälhavare i en Kalanthia-konfliktzon.', details: [
           'Ex-marinsoldaten Mead och stridsreplikanten Stix är de enda överlevarna efter att en förrädare inom bolaget lämnade truppen att dö i en Kalanthia-konfliktzon (Tokyo Nexus #1).',
           'De tog sig tillbaka till jorden och till Tokyo för att söka rättvisa. I Tokyo Nexus #5 framgår att förrädaren är deras gamle befälhavare Uldren, som stulit data från ett Tyrell-militärlabb. I Tokyo Nexus #8 möter Mead honom i en tillbakablick.'] },
@@ -987,8 +1105,8 @@
           'Ytterligare en Nexus-4 dödar sin ägare, vilket blir en PR-mardröm för Tyrell. Stahl möter Sgt. Gutman för att få det mörklagt, men han vägrar (Origins #6).',
           'Cal följer upprorets spår till Sektor 6B och får veta att Nexus-5:an är hans syster Nia, som väcker replikanter (Origins #7).'] },
         { id: 'era-5', from: 1, period: 'ÅR 2009', eraTag: 'ORIGINS', title: 'Slaget om Sektor 6B', description: 'Stahl anfaller slummen för att fånga Nexus-5:an, och Cal, Asa och Nia försvarar invånarna.', details: [
-          'Cal och Asa möter Nia, och de enas om att jaga den mordiska Nexus-4:an Filip (Origins #8).',
-          'Stahl beordrar att allt motstånd ska elimineras. Cal, Asa och Nia räddar invånare, och Asa dödar Filip. La Plume Sauvage förstörs (Origins #9–#10).',
+          'Cal och Asa möter Nia, och de går efter den mordiska Nexus-4:an Filip, som Asa dödar (Origins #8).',
+          'Stahls milis sätter slummen i brand, och Asa och Nia slår tillbaka medan Cal och Isaac går efter Stahl. Isaac skjuts till döds, och La Plume Sauvage förstörs (Origins #9–#10).',
           'Eldon Tyrell håller Stahl ansvarig och beordrar henne att reparera skadan (Origins #10).'] },
         { id: 'era-6', from: 1, period: 'ÅR 2009', eraTag: 'ORIGINS', title: 'Nias död och Blade Runner Unit', description: 'Cal pensionerar Nia, och två månader senare bildas LAPD:s Blade Runner Unit med honom som förste medlem.', details: [
           'Nia och Desiree angriper sändningsstudion där Stahl intervjuas. Cal skjuter sin egen syster på hennes begäran (Origins #11).',
@@ -1002,7 +1120,13 @@
           'Uldren får veta att Mead och Stix lever och vill döda dem innan de avslöjar honom. Rumiko är skickad av Tyrell för att slå ner på Cheshire och alla kopplade till dem (Tokyo Nexus #5).',
           'I Undercity konfronterar Stix Rumiko om den sista Remaking Aurora Yoke, medan Mead i en tillbakablick möter mannen som förrådde dem (Tokyo Nexus #8).'] },
         { id: 'era-9', work: 'tokyo', from: 9, period: 'ÅR 2015', eraTag: 'TOKYO NEXUS', title: 'Die With Honor', description: 'Sista akten av Tokyo Nexus börjar, med illegala replikanter bland hoten.', details: [
-          'Die With Honor fortsätter berättelsen från To Lose Is To Win. Hittills har bara det första numret kommit (Tokyo Nexus #9).'] }
+          'Die With Honor fortsätter berättelsen från To Lose Is To Win. Hittills har bara det första numret kommit (Tokyo Nexus #9).'] },
+        { id: 'era-a', from: 1, period: 'ÅR 2016–2018', eraTag: 'EFTER 2009', title: 'Nexus-6 och Nexus-7', description: 'Tyrell skapar Nexus-6 och det experimentella Nexus-7, Rachael.', details: ['Nexus-6-replikanten Yotun skapas 2016 och får delar av Eldon Tyrells minnen. Rachael, ett experimentellt Nexus-7 med minnen från Tyrells brorsdotter Lilith, skapas 2018. Tyrell använder henne som assistent och berättar aldrig att hon är replikant.', 'Samma år orsakar ett myteri av ett Nexus-6-stridsteam att replikanter förbjuds på jorden.'] },
+        { id: 'era-b', from: 1, period: 'NOVEMBER 2019', eraTag: 'EFTER 2009', title: 'Roy Batty och Tyrells död', description: 'Roy Batty leder en flykt från off-world-kolonierna och dödar Eldon Tyrell.', details: ['Blade Runnern Rick Deckard testar Rachael och upptäcker hennes natur. Nexus-6-replikanten Clovis kräver DNA-data för att förlänga sin livslängd men stoppas av Tyrells säkerhetsfolk.', 'Roy Batty tar sig in i Tyrells bostad via ett schackparti med J.F. Sebastian och kräver mer liv. Tyrell förklarar att det inte går att ändra, och Roy dödar honom. Lilith tar över ledningen av bolaget, och hatet mot replikanter växer.'] },
+        { id: 'era-c', from: 1, period: 'MAJ 2022', eraTag: 'EFTER 2009', title: 'Blackout', description: 'Det läckta replikantregistret leder till jakt på replikanter och en global kollaps.', details: ['När databasen över registrerade replikanter läcker ut börjar människosupremacister jaga och döda replikanter. Det kulminerar i Blackout, som slår ut planetens digitala teknik och orsakar ekonomisk kollaps.', 'FN inför Replicant Prohibition Act och bildar Replicant Underground Task Force. Tyrell Corporation går så småningom under, och dess tillgångar övertas av Canaan Corporation och till slut Wallace Corporation.'] },
+        { id: 'era-d', from: 1, period: 'ÅR 2025', eraTag: 'EFTER 2009', title: 'Wallace löser matbristen', description: 'Wallace Corporation delar patent på bioreaktorer och syntetiskt protein.', details: ['Bolaget erbjuder en lösning på matbristen utan föroreningar från den giftiga jorden. De återför även digital teknik via Wallace Datalink Network.'] },
+        { id: 'era-e', from: 1, period: 'ÅR 2036', eraTag: 'EFTER 2009', title: 'Förbudet hävs', description: 'Replikantförbudet hävs när Nexus-9 introduceras.', details: ['Efter över ett decennium utan lagliga replikanter introduceras Nexus-9 och förbudet upphävs. År 2049 lever många människor fortfarande kvar på den överbefolkade planeten.'] },
+        { id: 'era-f', from: 1, period: 'ÅR 2039', eraTag: 'EFTER 2009', title: 'Cal och Ash', description: 'Ash Ashina söker upp den pensionerade Cal för att döda Niander Wallace.', details: ['Cal Moreaux är nu en välkänd gestalt i Los Angeles undre värld. Före detta Blade Runnern Aahna Ash Ashina söker upp honom för att få hjälp att döda Niander Wallace, och han går med på det eftersom han är skyldig henne en tjänst.'] }
       ]
     };
 
@@ -1024,11 +1148,12 @@
       if (Array.isArray(ARCHIVE_DATA[k])) ARCHIVE_DATA[k] = ARCHIVE_DATA[k].filter((x) => (x.from || 1) <= (PROGRESS[x.work || 'origins'] || 0));
     });
     function applyReadMode() {
+      return;
       const pct = Math.round((READ / TOTAL) * 100);
-      document.getElementById('hdr-lock').textContent = 'SPOILER-SKYDD AKTIVT: ' + Object.keys(PROGRESS).map((k) => `${WORKS[k].short} #${PROGRESS[k]}`).join(' · ');
+      document.getElementById('hdr-lock').textContent = 'LÄST: ' + Object.keys(PROGRESS).map((k) => `${WORKS[k].short} #${PROGRESS[k]}`).join(' · ');
       document.getElementById('hdr-prog').textContent = `${READ} / ${TOTAL} NUMMER (${pct} %)`;
       document.getElementById('hdr-bar').style.width = pct + '%';
-      document.getElementById('hdr-after').textContent = READ >= TOTAL ? 'ORIGINS KLAR' : `LÅST EFTER #${READ}`;
+      document.getElementById('hdr-after').textContent = READ >= TOTAL ? 'ORIGINS KLAR' : `LÄST TILL #${READ}`;
     }
 
     const LINKS = [['Cal Moreaux','cal-moreaux'],['Cal','cal-moreaux'],['Lydia Kine','lydia-kine'],['Lydia','lydia-kine'],['Marcus Kine','markus-kine'],['Marcus','markus-kine'],['Effie Koropey','effie-koropey'],['Effie','effie-koropey'],['Ilora Stahl','ilora-stahl'],['Stahl','ilora-stahl'],['Eldon Tyrell','eldon-tyrell'],['Eldon','eldon-tyrell'],['Asa','asa'],['Arnault','arnault'],['Nia','nia'],['Divina','divina'],['Avery','avery'],['Chen','chen'],['Dante','dante'],['Osha','osha'],['Peter Gutman','gutman'],['Gutman','gutman'],['Desiree','des'],['Des','des'],['Carlisle','carlisle']];
@@ -1039,10 +1164,12 @@
       if (!a) return '';
       const chip = (x) => {
         const c = x.id && ARCHIVE_DATA.characters.find((k) => k.id === x.id);
+        const ref = !c && x.name ? findEntry(x.name) : null;
         const label = (c ? c.name : x.name) + (x.note ? ` (${x.note})` : '');
-        return c
-          ? `<button type="button" onclick="openCharacterModal('${c.id}')" class="px-2 py-0.5 rounded bg-[#192030] font-mono text-[11px] text-noir-cyan hover:text-noir-amberBright cursor-pointer">${label}</button>`
-          : `<span class="px-2 py-0.5 rounded bg-[#192030] font-mono text-[11px] text-slate-300">${label}</span>`;
+        const cls = 'px-2 py-0.5 rounded bg-[#192030] font-mono text-[11px]';
+        if (c) return `<button type="button" onclick="openCharacterModal('${c.id}')" class="${cls} text-noir-cyan hover:text-noir-amberBright cursor-pointer">${label}</button>`;
+        if (ref) return `<button type="button" onclick="openEntry('${ref.id}')" class="${cls} text-noir-cyan hover:text-noir-amberBright cursor-pointer">${label}</button>`;
+        return `<span class="${cls} text-slate-300">${label}</span>`;
       };
       return [['INDIVIDER', a.individer], ['PLATSER', a.platser], ['GRUPPER', a.grupper], ['FÖREMÅL', a.foremal]]
         .filter((g) => g[1] && g[1].length)
@@ -1068,6 +1195,8 @@
       activeTab: 'characters',
       characterFaction: 'all',
       characterWork: 'all',
+      placeCat: 'all',
+      groupCat: 'all',
       searchQuery: '',
       selectedCharacterId: null
     };
@@ -1078,10 +1207,10 @@
       switchTab('characters');
     });
 
-    const isCompany = (l) => /^(FÖRETAG|MYNDIGHET)/.test(l.type);
+    const isCompany = (l) => /^(FÖRETAG|MYNDIGHET|GRUPP)/.test(l.type);
     const getCompanies = () => ARCHIVE_DATA.locations.filter(isCompany);
     const getPlaces = () => ARCHIVE_DATA.locations.filter((l) => !isCompany(l));
-    const TAB_TITLES = { characters: 'KARAKTÄRER', companies: 'FÖRETAG', locations: 'PLATSER', events: 'HÄNDELSER', timeline: 'TIDSLINJE', issues: 'NUMMER' };
+    const TAB_TITLES = { characters: 'KARAKTÄRER', companies: 'GRUPPER', locations: 'PLATSER', objects: 'OBJEKT', events: 'HÄNDELSER', timeline: 'TIDSLINJE', issues: 'NUMMER' };
 
     function toggleMenu(force) {
       const panel = document.getElementById('menu-panel');
@@ -1095,6 +1224,7 @@
     function updateBadges() {
       document.getElementById('badge-characters').textContent = ARCHIVE_DATA.characters.length;
       document.getElementById('badge-issues').textContent = ARCHIVE_DATA.events.length;
+      document.getElementById('badge-objects').textContent = ARCHIVE_DATA.objects.length;
       document.getElementById('badge-companies').textContent = getCompanies().length;
       document.getElementById('badge-locations').textContent = getPlaces().length;
       document.getElementById('badge-events').textContent = ARCHIVE_DATA.events.length;
@@ -1107,7 +1237,7 @@
         closeCharacterModal(false);
       }
 
-      const tabs = ['characters', 'companies', 'locations', 'events', 'timeline', 'issues'];
+      const tabs = ['characters', 'companies', 'locations', 'objects', 'events', 'timeline', 'issues'];
       tabs.forEach((t) => {
         const btn = document.getElementById(`tab-${t}`);
         const badge = document.getElementById(`badge-${t}`);
@@ -1126,6 +1256,16 @@
       renderList();
     }
 
+    function setGroupCat(key) {
+      state.groupCat = key;
+      renderList();
+    }
+
+    function setPlaceCat(key) {
+      state.placeCat = key;
+      renderList();
+    }
+
     function setCharacterWork(key) {
       state.characterWork = key;
       state.characterFaction = 'all';
@@ -1139,6 +1279,22 @@
 
     function renderCharacterSubfilters() {
       const container = document.getElementById('character-subfilters');
+      if (state.activeTab === 'companies') {
+        const gcats = [['foretag', 'FÖRETAG & KONCERNER'], ['myndighet', 'POLIS & MYNDIGHETER'], ['grupp', 'ÖVRIGA GRUPPER']];
+        const groups = getCompanies();
+        container.classList.remove('hidden');
+        container.innerHTML = [['all', 'ALLA', groups.length], ...gcats.map(([k, l]) => [k, l, groups.filter((p) => p.cat === k).length]).filter((c) => c[2] > 0)]
+          .map(([k, l, n]) => `<button type="button" onclick="setGroupCat('${k}')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border font-mono text-[11px] tracking-[0.05em] uppercase cursor-pointer ${state.groupCat === k ? 'bg-noir-amberDark border-noir-amber/70 text-noir-amberBright font-bold' : 'bg-noir-card border-noir-border text-noir-muted hover:text-slate-200'}">${l} <span class="text-[10px] opacity-70">${n}</span></button>`).join('');
+        return;
+      }
+      if (state.activeTab === 'locations') {
+        const cats = [['land', 'LÄNDER & DELSTATER'], ['stad', 'STÄDER & OMRÅDEN'], ['plats', 'BYGGNADER & STÄLLEN'], ['varld', 'VÄRLDAR & KOLONIER']];
+        const places = getPlaces();
+        container.classList.remove('hidden');
+        container.innerHTML = [['all', 'ALLA', places.length], ...cats.map(([k, l]) => [k, l, places.filter((p) => p.cat === k).length]).filter((c) => c[2] > 0)]
+          .map(([k, l, n]) => `<button type="button" onclick="setPlaceCat('${k}')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border font-mono text-[11px] tracking-[0.05em] uppercase cursor-pointer ${state.placeCat === k ? 'bg-noir-amberDark border-noir-amber/70 text-noir-amberBright font-bold' : 'bg-noir-card border-noir-border text-noir-muted hover:text-slate-200'}">${l} <span class="text-[10px] opacity-70">${n}</span></button>`).join('');
+        return;
+      }
       if (state.activeTab !== 'characters') {
         container.classList.add('hidden');
         container.innerHTML = '';
@@ -1188,12 +1344,36 @@
         .join('');
     }
 
+    function findEntry(name) {
+      const n = name.toLowerCase();
+      const all = [...ARCHIVE_DATA.locations, ...(ARCHIVE_DATA.objects || [])];
+      return all.find((l) => l.name.toLowerCase() === n || l.name.toLowerCase().startsWith(n + ' (') || (l.aliases || []).some((a) => a.toLowerCase() === n));
+    }
+
+    function openEntry(id) {
+      const objs = ARCHIVE_DATA.objects || [];
+      const item = [...ARCHIVE_DATA.locations, ...objs].find((x) => x.id === id);
+      if (!item) return;
+      const tab = objs.some((o) => o.id === id) ? 'objects' : isCompany(item) ? 'companies' : 'locations';
+      if (state.selectedCharacterId) closeCharacterModal(false);
+      document.getElementById('search-input').value = '';
+      state.searchQuery = '';
+      document.getElementById('clear-search-btn').classList.add('hidden');
+      state.placeCat = 'all';
+      state.groupCat = 'all';
+      switchTab(tab);
+      const el = document.querySelector(`[data-entry="${id}"]`);
+      if (el) { el.click(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    }
+
     function goHome() {
       document.getElementById('search-input').value = '';
       state.searchQuery = '';
       document.getElementById('clear-search-btn').classList.add('hidden');
       state.characterFaction = 'all';
       state.characterWork = 'all';
+      state.placeCat = 'all';
+      state.groupCat = 'all';
       if (state.selectedCharacterId) closeCharacterModal(false);
       switchTab('characters');
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1278,34 +1458,47 @@
           `;
           container.appendChild(card);
         });
-      } else if (state.activeTab === 'locations' || state.activeTab === 'companies') {
-        const source = state.activeTab === 'companies' ? getCompanies() : getPlaces();
+      } else if (state.activeTab === 'locations' || state.activeTab === 'companies' || state.activeTab === 'objects') {
+        const source = state.activeTab === 'objects' ? ARCHIVE_DATA.objects : state.activeTab === 'companies' ? getCompanies().filter((p) => state.groupCat === 'all' || p.cat === state.groupCat) : getPlaces().filter((p) => state.placeCat === 'all' || p.cat === state.placeCat);
         const filtered = source.filter((loc) => {
           return (
             loc.name.toLowerCase().includes(q) ||
             loc.type.toLowerCase().includes(q) ||
-            loc.sector.toLowerCase().includes(q) ||
+            (loc.sector || '').toLowerCase().includes(q) ||
             loc.description.toLowerCase().includes(q)
           );
         });
 
         if (filtered.length === 0) {
-          container.innerHTML = renderEmptyState(state.activeTab === 'companies' ? 'Inga företag matchade din sökning.' : 'Inga platser matchade din sökning.');
+          container.innerHTML = renderEmptyState(state.activeTab === 'objects' ? 'Inga objekt matchade din sökning.' : state.activeTab === 'companies' ? 'Inga grupper matchade din sökning.' : 'Inga platser matchade din sökning.');
           return;
         }
 
         filtered.forEach((loc) => {
           const card = document.createElement('article');
-          card.className = 'rounded-xl bg-noir-card border border-noir-border border-l-[3px] border-l-noir-amber p-4 space-y-2';
+          card.className = 'rounded-xl bg-noir-card border border-noir-border border-l-[3px] border-l-noir-amber p-4 space-y-2 cursor-pointer';
+          card.dataset.entry = loc.id;
+          const first = loc.description.split(/(?<=\.)\s/)[0];
           card.innerHTML = `
             <div class="flex items-center justify-between gap-2">
               <span class="font-mono text-[10.5px] font-bold tracking-[0.07em] text-noir-amber uppercase">${loc.type}</span>
               <span class="px-2 py-0.5 rounded bg-[#192030] font-mono text-[10px] text-noir-cyan">${loc.firstAppearance}</span>
             </div>
             <h3 class="font-mono text-[15px] font-bold text-white">${loc.name}</h3>
-            <div class="font-mono text-[11px] text-noir-muted">SEKTOR: ${loc.sector}</div>
-            <p class="text-[13px] text-slate-300 leading-relaxed pt-1">${loc.description}</p>
+            <p class="loc-preview text-[13px] text-slate-400 leading-relaxed line-clamp-2">${first}</p>
+            <div class="loc-more hidden space-y-2">
+              ${loc.sector ? `<div class="font-mono text-[11px] text-noir-muted">SEKTOR: ${loc.sector}</div>` : ''}
+              <p class="text-[13px] text-slate-300 leading-relaxed pt-1">${loc.description}</p>
+              ${(loc.sections || []).map((sec) => `<div class="mt-2 space-y-1.5"><div class="font-mono text-[11px] font-bold tracking-[0.08em] uppercase text-noir-amberBright">${sec.title}</div>${sec.paras.map((p) => `<p class="text-[12.5px] text-slate-300 leading-relaxed">${p}</p>`).join('')}</div>`).join('')}
+              ${loc.later ? `<div class="mt-2 space-y-2"><div class="font-mono text-[11px] font-bold tracking-[0.08em] uppercase text-noir-amberBright">Senare historia</div><div class="space-y-2 text-[12.5px] text-slate-300 leading-relaxed">${loc.later.map((p) => `<p>${p}</p>`).join('')}</div></div>` : ''}
+            </div>
+            <div class="loc-hint font-mono text-[10px] text-noir-cyan tracking-[0.06em]">TRYCK FÖR MER ▾</div>
           `;
+          card.addEventListener('click', () => {
+            const open = card.querySelector('.loc-more').classList.toggle('hidden') === false;
+            card.querySelector('.loc-preview').classList.toggle('hidden', open);
+            card.querySelector('.loc-hint').textContent = open ? 'DÖLJ ▴' : 'TRYCK FÖR MER ▾';
+          });
           container.appendChild(card);
         });
       } else if (state.activeTab === 'events') {
@@ -1367,7 +1560,7 @@
         });
         const lock = document.createElement('div');
         lock.className = 'rounded-xl border border-dashed border-noir-border p-3.5 font-mono text-[11px] text-noir-muted text-center';
-        if (READ < TOTAL) { lock.textContent = `ORIGINS ${READ + 1}–${TOTAL} // LÅSTA TILLS DU LÄST DEM`; container.appendChild(lock); }
+        
       } else if (state.activeTab === 'timeline') {
         const filtered = ARCHIVE_DATA.timeline.filter((era) => {
           return (
@@ -1428,24 +1621,6 @@
         });
 
         container.appendChild(wrapper);
-
-        const spoilerLockCard = document.createElement('div');
-        spoilerLockCard.className = 'mt-5 rounded-xl bg-noir-amberDark/80 border border-noir-amberBorder p-4 flex items-start gap-3';
-        spoilerLockCard.innerHTML = `
-          <svg class="w-5 h-5 text-noir-amber flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-          </svg>
-          <div>
-            <div class="font-mono text-[11.5px] font-bold tracking-[0.06em] text-noir-amberBright uppercase mb-1">
-              LÅST TIDSLINJE
-            </div>
-            <p class="text-[12.5px] text-amber-100/80 leading-relaxed">
-              Händelser ur verk och nummer du inte har läst hålls dolda och låses upp i takt med din läsning.
-            </p>
-          </div>
-        `;
-        container.appendChild(spoilerLockCard);
       }
     }
 
@@ -1485,7 +1660,7 @@
       }
 
       const bioContainer = document.getElementById('detail-bio');
-      bioContainer.innerHTML = char.bio.map((p) => `<p>${linkify(p, char.id)}${srcChips(p)}</p>`).join('') + (char.later ? `<div class="mt-4 rounded-xl border border-dashed border-noir-amberBorder p-3"><button type="button" onclick="this.nextElementSibling.classList.toggle('hidden')" class="w-full text-left font-mono text-[11px] font-bold tracking-[0.07em] text-noir-amberBright cursor-pointer">SENARE ÖDEN // SPOILERS ▾</button><div class="hidden mt-3 space-y-3">${char.later.map((p) => `<p>${linkify(p, char.id)}${srcChips(p)}</p>`).join('')}</div></div>` : '');
+      bioContainer.innerHTML = char.bio.map((p) => `<p>${linkify(p, char.id)}${srcChips(p)}</p>`).join('') + (char.later ? `<div class="mt-2 space-y-3"><div class="font-mono text-[11px] font-bold tracking-[0.08em] uppercase text-noir-amberBright">Senare öden</div><div class="space-y-3">${char.later.map((p) => `<p>${linkify(p, char.id)}${srcChips(p)}</p>`).join('')}</div></div>` : '');
 
       updateDetailPortraitUI(characterId);
 
